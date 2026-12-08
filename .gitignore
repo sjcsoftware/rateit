@@ -43,3 +43,6 @@ npm-debug.log*
 dist/builder-debug.yml
 dist/latest-mac.yml
 dist/latest.yml
+
+# Design-check scratch files
+.taste-skill/
